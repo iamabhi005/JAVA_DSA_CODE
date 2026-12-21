@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0275-h-index-ii](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0275-h-index-ii) |
 | [0287-find-the-duplicate-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Binary Search
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0049-group-anagrams) |
 | [0268-missing-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0349-intersection-of-two-arrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -152,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0049-group-anagrams) |
 | [0268-missing-number](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/iamabhi005/JAVA_DSA_CODE/tree/master/0349-intersection-of-two-arrays) |
 ## Backtracking
 |  |
 | ------- |
